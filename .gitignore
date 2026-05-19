@@ -1,0 +1,44 @@
+# Data — NEVER commit
+data/
+datasets/
+snapshots/
+*.zip
+*.tar
+*.tar.gz
+
+# Trained weights (may carry confidential information via training data)
+*.pt
+*.onnx
+*.engine
+*.tflite
+
+# Raw / annotated media
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tif
+*.tiff
+
+# Outputs
+runs/
+outputs/
+*.json
+!configs/*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+.DS_Store
